@@ -25,10 +25,10 @@ build instead of silently rendering nothing.
 | File | Renders |
 | --- | --- |
 | `src/data/site.ts` | Name, role, links, hero copy, about paragraphs, navigation |
-| `src/content/highlights.yaml` | "What I do now" cards in the About section |
+| `src/content/highlights.yaml` | "Current focus" list in the About section |
 | `src/content/experience.yaml` | Experience timeline, one entry per company with one or more positions |
-| `src/content/projects.yaml` | Selected work (`featured: true` renders the problem / approach / outcome case study) and the "More projects" grid |
-| `src/content/skills.yaml` | Skill groups with logos or built-in glyphs and tag chips |
+| `src/content/projects.yaml` | Selected work (`featured: true` renders the problem / approach / outcome case study) and the "Earlier projects" list |
+| `src/content/skills.yaml` | Skill groups, one row of skill names per group (the summary shows as a tooltip) |
 | `src/content/certifications.yaml` | Certifications, awards and education |
 
 Logos and badges are plain files under `public/images/`. Line icons referenced by `glyph:` or

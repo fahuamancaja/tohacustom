@@ -7,6 +7,9 @@ export const site = {
   url: 'https://fernandohuamancaja.com',
   email: 'fahuamancaja@gmail.com',
   headline: 'I build cloud platforms and AI agents on Azure.',
+  summary:
+    'I lead cloud and AI integration work on Microsoft Azure: infrastructure defined in Terraform, multi-agent workflows in Python with Semantic Kernel on Azure AI Foundry, and the APIs and event-driven integrations that connect them to real systems.',
+  focus: 'Azure, AI agents and system integration',
   description:
     'Fernando Huamancaja is a cloud and AI integration engineer at CapTech. He builds Azure infrastructure with Terraform, orchestrates AI agents in Python with Semantic Kernel on Azure AI Foundry, and ships the APIs and event-driven integrations around them.',
   tagline: 'Azure · Terraform · Python · Semantic Kernel · AI Foundry · .NET',

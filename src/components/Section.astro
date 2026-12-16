@@ -1,0 +1,25 @@
+---
+/**
+ * Resume-style section: the title sits in a narrow left column on large screens
+ * and above the content on small ones. Sections are separated by a hairline rule.
+ */
+interface Props {
+  id: string;
+  title: string;
+  intro?: string;
+  class?: string;
+}
+const { id, title, intro, class: className } = Astro.props;
+---
+
+<section id={id} class:list={['border-t rule py-14 sm:py-16 lg:py-20', className]}>
+  <div class="container-page grid gap-8 lg:grid-cols-[12rem_1fr] lg:gap-12">
+    <div>
+      <h2 class="text-lg font-semibold tracking-tight lg:sticky lg:top-24">{title}</h2>
+    </div>
+    <div class="min-w-0">
+      {intro && <p class="mb-8 max-w-2xl text-base leading-relaxed text-slate-600 dark:text-slate-400">{intro}</p>}
+      <slot />
+    </div>
+  </div>
+</section>

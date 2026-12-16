@@ -1,4 +1,4 @@
-# "What I do now" cards shown next to the About text.
+# "Current focus" list in the About section.
 - id: azure-iac
   order: 1
   title: Azure cloud & infrastructure as code
