@@ -1,5 +1,5 @@
 # Featured entries render as case studies (problem / approach / outcome).
-# Everything else renders in the "More projects" grid.
+# Everything else renders in the "Earlier projects" list.
 - id: ai-agent-platform
   order: 1
   featured: true
@@ -58,16 +58,6 @@
   summary: TMDB-backed movie search. ASP.NET Core API with Entity Framework and an Angular client, run against SQLite and a PostgreSQL Docker container.
   tags: [ASP.NET Core, Angular, PostgreSQL]
 
-- id: datingapp
-  order: 6
-  name: DatingAppUpdated
-  role: Developer
-  timeline: January 2021
-  logo: /images/skills/angular.svg
-  repo: https://github.com/fahuamancaja/DatingAppUpdated
-  summary: Full-stack course project on ASP.NET Core 5 and Angular 10 with TypeScript, covering auth, SignalR and paging.
-  tags: [ASP.NET Core, Angular, SignalR]
-
 - id: nocbox
   order: 7
   name: NocBox 2.0
@@ -85,12 +75,3 @@
   logo: /images/skills/csharp.png
   summary: Xamarin.Forms mobile app that tracks shift schedules, days remaining and hours left, with SQLite local storage.
   tags: [C#, Xamarin.Forms, SQLite]
-
-- id: hospital-management
-  order: 9
-  name: Hospital Management System
-  role: Developer
-  timeline: September 2020
-  logo: /images/skills/csharp.png
-  summary: Employee login and medical records desktop app on .NET Framework with LINQ, Entity Framework and SQLite.
-  tags: [C#, Entity Framework, SQLite]
